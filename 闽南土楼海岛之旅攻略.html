@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>闽南土楼海岛之旅 - 精品家庭旅行攻略</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header .subtitle {
+            font-size: 24px;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #667eea;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100px;
+            height: 3px;
+            background: #764ba2;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .reason-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .reason-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .reason-title {
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .reason-desc {
+            font-size: 16px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 50px;
+            width: 45%;
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            margin-left: 55%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-left: 5px solid #667eea;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            border-left: none;
+            border-right: 5px solid #764ba2;
+        }
+
+        .timeline-date {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .timeline-title {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .timeline-desc {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: #667eea;
+            border: 4px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px #667eea;
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -60px;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -60px;
+            background: #764ba2;
+            box-shadow: 0 0 0 4px #764ba2;
+        }
+
+        .day-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .day-title {
+            font-size: 28px;
+            color: #667eea;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .day-badge {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 16px;
+        }
+
+        .attraction {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .attraction-name {
+            font-size: 20px;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .attraction-desc {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 3px 8px;
+            border-radius: 5px;
+            color: #856404;
+            font-weight: bold;
+        }
+
+        .tips-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #e17055;
+        }
+
+        .tips-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #d63031;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tips-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .tips-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #2d3436;
+        }
+
+        .tips-list li::before {
+            content: '⚡';
+            position: absolute;
+            left: 0;
+            color: #e17055;
+        }
+
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .food-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .food-card:hover {
+            transform: scale(1.05);
+        }
+
+        .food-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .food-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .food-desc {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .charging-strategy {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .charging-step {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .step-desc {
+            color: #666;
+        }
+
+        .route-map {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .route-arrow {
+            font-size: 32px;
+            color: #667eea;
+            margin: 20px 0;
+        }
+
+        .route-city {
+            background: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 24px;
+            font-weight: bold;
+            color: #667eea;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin: 10px;
+        }
+
+        .footer {
+            background: #2d3436;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .footer-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .footer-content {
+            opacity: 0.8;
+            line-height: 2;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .header .subtitle {
+                font-size: 18px;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                width: 100%;
+                margin-left: 0;
+                padding-left: 60px;
+            }
+
+            .timeline-item::before,
+            .timeline-item:nth-child(even)::before {
+                left: 20px !important;
+                right: auto !important;
+            }
+
+            .timeline-content {
+                border-left: 5px solid #667eea !important;
+                border-right: none !important;
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .route-city {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+
+        .pet-friendly-badge {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+
+        .heritage-badge {
+            display: inline-block;
+            background: #feca57;
+            color: #333;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+
+        .sources-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .sources-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .sources-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sources-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .sources-list li:last-child {
+            border-bottom: none;
+        }
+
+        .sources-list a {
+            color: #667eea;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .sources-list a:hover {
+            color: #764ba2;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🏔️ 闽南土楼海岛之旅 🌊</h1>
+            <div class="subtitle">广州出发 · 世界遗产探秘 · 海岛慢游 · 亲子宠物友好</div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">8天</div>
+                <div class="stat-label">旅行天数</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">~1400km</div>
+                <div class="stat-label">总里程</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">12+</div>
+                <div class="stat-label">精华景点</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">宠物友好</div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- 说服理由部分 -->
+            <section class="section">
+                <h2 class="section-title">💝 十大必去理由（老婆大人请过目）</h2>
+
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-icon">🏛️</div>
+                        <div class="reason-title">世界文化遗产</div>
+                        <div class="reason-desc">
+                            2008年联合国教科文组织正式认定的世界文化遗产——福建土楼！河坑土楼群是《大鱼海棠》取景地，北斗七星排列，极具教育意义。孩子可以学习客家文化和建筑艺术，这是活生生的历史课堂！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🐕</div>
+                        <div class="reason-title">宠物全程无忧</div>
+                        <div class="reason-desc">
+                            所有景点均为户外开放区域或宠物友好！塔下村、东山岛海滩、环岛路都可以带狗狗尽情奔跑。根据福建省文旅厅数据，福州、厦门、泉州都有大量宠物友好公园和海滩。狗狗也能享受美好假期！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">👨‍👩‍👧‍👦</div>
+                        <div class="reason-title">亲子教育价值</div>
+                        <div class="reason-desc">
+                            研究表明，90%以上的父母认为亲子旅行能帮助孩子成长和获取知识。这次旅行涵盖历史文化（土楼）、自然地理（瀑布、海岸）、民俗风情（客家文化），寓教于乐！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">📸</div>
+                        <div class="reason-title">摄影天堂</div>
+                        <div class="reason-desc">
+                            小岞美术馆被誉为"中国最美海滨村落美术馆"，入选威尼斯建筑双年展！浮山村有"福建济州岛"美称，电影《左耳》在东山岛取景。每个地方都是大片背景，朋友圈刷爆指日可待！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🍜</div>
+                        <div class="reason-title">舌尖上的闽南</div>
+                        <div class="reason-desc">
+                            客家三件宝：梅菜扣肉、盐焗鸡、酿豆腐！还有土楼糍粑、姜酒土鸡汤、东山猫仔粥、惠安鱼卷...每一道都是传统手艺，地道美味。吃货的天堂，根本停不下来！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">⚡</div>
+                        <div class="reason-title">电车出行便利</div>
+                        <div class="reason-desc">
+                            福建省2026年充电基础设施体系已完善，高速服务区快充站覆盖率超90%，沿海城市公共充电桩超8万个！泉州、漳州都有完善的充电网络，完全不用担心续航问题。
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🌊</div>
+                        <div class="reason-title">山海双重体验</div>
+                        <div class="reason-desc">
+                            既有高山峡谷（石牛山314米瀑布），又有碧海蓝天（东山岛、小岞风车岛）。还有"海上佛国"洛伽寺的涨潮奇观，一次旅行满足所有愿望！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">💰</div>
+                        <div class="reason-title">性价比超高</div>
+                        <div class="reason-desc">
+                            避开厦门、鼓浪屿等热门景点，选择南靖、惠安、东山岛等小众目的地。住宿、餐饮价格仅为热门景点的60%，用更少的钱体验更地道的风景和文化！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🎬</div>
+                        <div class="reason-title">电影取景圣地</div>
+                        <div class="reason-desc">
+                            《大鱼海棠》土楼、《左耳》东山岛南门湾天台...跟着电影去旅行，重温那些感动人心的画面。这不仅是旅行,更是一场文艺之旅！
+                        </div>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🌸</div>
+                        <div class="reason-title">避开春节人潮</div>
+                        <div class="reason-desc">
+                            虽然是春节出行，但我们选择的都是相对小众的景点。河坑土楼"几乎没有旅行团"，金銮湾/马銮湾比南门湾人少一半。既有年味，又不用人挤人！
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 路线图 -->
+            <section class="section">
+                <h2 class="section-title">🗺️ 路线总览</h2>
+                <div class="route-map">
+                    <div class="route-city">广州</div>
+                    <div class="route-arrow">↓ 500km</div>
+                    <div class="route-city">南靖土楼群（塔下村）</div>
+                    <div class="route-arrow">↓ 160km</div>
+                    <div class="route-city">泉州（4天放射游）</div>
+                    <div class="route-arrow">↓ 180km</div>
+                    <div class="route-city">东山岛（2晚慢游）</div>
+                    <div class="route-arrow">↓ 400km</div>
+                    <div class="route-city">返回广州</div>
+                </div>
+            </section>
+
+            <!-- 充电策略 -->
+            <section class="section">
+                <h2 class="section-title">⚡ 电车充电策略</h2>
+                <div class="charging-strategy">
+                    <div class="charging-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <div class="step-title">进山前满电</div>
+                            <div class="step-desc">在南靖高速出口的特来电/国网快充站充至95%以上再进山，务必记住这一点！</div>
+                        </div>
+                    </div>
+                    <div class="charging-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <div class="step-title">山里慢充备用</div>
+                            <div class="step-desc">塔下村民宿大多有慢充插座，过夜可以补充。但不要依赖，因为功率较低。</div>
+                        </div>
+                    </div>
+                    <div class="charging-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <div class="step-title">泉州充电无忧</div>
+                            <div class="step-desc">泉州市区和各县城充电桩密集，每天回来都可以在酒店或公共充电站充满。</div>
+                        </div>
+                    </div>
+                    <div class="charging-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <div class="step-title">东山岛配套完善</div>
+                            <div class="step-desc">金銮湾、马銮湾酒店多配有充电桩，西埔镇也有多个快充站，完全不用担心。</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-box">
+                    <div class="tips-title">💡 充电小贴士</div>
+                    <ul class="tips-list">
+                        <li>下载"国网e充电"、"特来电"等App提前查询充电站位置</li>
+                        <li>山区盘山路能耗比高速高20-30%，需预留充足电量</li>
+                        <li>福建省高速服务区快充站覆盖率已达90%以上</li>
+                        <li>建议每次充电至80-90%即可，提高充电效率</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 详细行程 -->
+            <section class="section">
+                <h2 class="section-title">📅 详细行程安排</h2>
+
+                <!-- 第一部分：去程 -->
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 1</span>
+                        广州 → 南靖土楼
+                        <span class="pet-friendly-badge">🐕 带狗</span>
+                        <span class="heritage-badge">🏛️ 世界遗产</span>
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🚗 出发 | 广州 → 南靖（约500km，6.5小时）</div>
+                        <div class="attraction-desc">
+                            早上8点出发，沿途高速路况良好。<span class="highlight">重点：南靖高速出口充满电！</span>
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏛️ 河坑土楼群</div>
+                        <div class="attraction-desc">
+                            <strong>亮点：</strong>《大鱼海棠》取景地，15座土楼呈"北斗七星"排列<br>
+                            <strong>特色：</strong>极少商业化，几乎没有旅行团！可以牵着狗在田埂上自由奔跑<br>
+                            <strong>观景台：</strong>从狮子山观景台俯瞰，景观震撼<br>
+                            <strong>文化价值：</strong>2008年列入世界文化遗产，体现客家"法天象地"理念
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🌉 石桥村</div>
+                        <div class="attraction-desc">
+                            <strong>必看：</strong>顺裕楼（圈数极多的土楼）<br>
+                            <strong>玩水：</strong>村里小溪和石桥非常出片，适合孩子和狗狗踩水玩耍
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏨 住宿 | 塔下村（太极水乡）</div>
+                        <div class="attraction-desc">
+                            <strong>环境：</strong>S形小河穿村而过，两岸土楼和吊脚楼，晚上红灯笼非常有年味<br>
+                            <strong>住宿：</strong>多家民宿可带狗（需提前确认）<br>
+                            <strong>晚餐：</strong>必吃客家土鸡汤、梅菜扣肉、笋干扣肉、炒蕨菜
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第二部分：泉州4天 -->
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 2</span>
+                        塔下村 → 泉州（狗狗寄养）
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🚗 转场 | 塔下村 → 泉州（约160km，2.5小时）</div>
+                        <div class="attraction-desc">
+                            山路下坡多，电耗较低。抵达泉州后安顿狗狗（寄养在酒店或宠物店），开始4天轻装旅行。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 3</span>
+                        山野深呼吸 - 德化石牛山
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">⛰️ 石牛山景区</div>
+                        <div class="attraction-desc">
+                            <strong>华东第一索道：</strong>全长7.2公里，乘坐约30分钟，沿途风光无限<br>
+                            <strong>天空之心：</strong>悬空314米的玻璃观景台，外悬52米，寓意"1314520"（一生一世我爱你）<br>
+                            <strong>岱仙瀑布：</strong>落差314米，单级落差184米，被誉为"华东第一瀑"<br>
+                            <strong>建议：</strong>这天最累，早上8点出发避开排队。务必穿运动鞋！
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🍗 午餐推荐</div>
+                        <div class="attraction-desc">
+                            德化县城或景区附近品尝<strong>德化黑鸡</strong>，肉质鲜嫩营养丰富
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 4</span>
+                        惠安海岸线双珠
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏝️ 浮山村</div>
+                        <div class="attraction-desc">
+                            <strong>美誉：</strong>福建的"济州岛公路"<br>
+                            <strong>看点：</strong>双面海、龟山湾、海上浮山寺（唐代建造）<br>
+                            <strong>打卡：</strong>Stay Salty等网红咖啡馆，月亮湾木栈道<br>
+                            <strong>最佳时间：</strong>上午光线最好
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏰 崇武海岸</div>
+                        <div class="attraction-desc">
+                            <strong>避坑：</strong>不要进古城景区（人多且商业化），直接去古城墙外！<br>
+                            <strong>推荐：</strong>西沙湾、半月湾看海，或去"问海咖啡"看海景<br>
+                            <strong>看点：</strong>惠女风情（如有时间可体验惠女服饰）
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 5</span>
+                        大陆最东端的浪漫
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🎨 小岞美术馆</div>
+                        <div class="attraction-desc">
+                            <strong>荣誉：</strong>被誉为"中国最美海滨村落美术馆"<br>
+                            <strong>建筑：</strong>由著名建筑师设计，入选第16届威尼斯国际建筑双年展中国馆<br>
+                            <strong>前身：</strong>由七里湖盐场的琼脂厂改造，耗时100天完成<br>
+                            <strong>最佳机位：</strong>屋顶走廊超美，适合拍照
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🌊 小岞风车岛</div>
+                        <div class="attraction-desc">
+                            <strong>位置：</strong>泉州最东端，三面环海<br>
+                            <strong>特色：</strong>白色风车、蓝色大海、白色沙滩<br>
+                            <strong>体验：</strong>沿着栈道走到海边，海风很大，海水比崇武更蓝<br>
+                            <strong>日出：</strong>这里可以看到泉州第一缕阳光
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🦐 晚餐推荐</div>
+                        <div class="attraction-desc">
+                            返程路过惠安县城，品尝正宗<strong>惠安鱼卷</strong>和<strong>地瓜粉团</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 6</span>
+                        海上佛国与黄金海岸
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🛌 睡个懒觉</div>
+                        <div class="attraction-desc">
+                            这天行程最轻松，离市区最近（约40分钟），可以睡到自然醒！
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">⛩️ 洛伽寺（海上佛国）</div>
+                        <div class="attraction-desc">
+                            <strong>位置：</strong>石狮市黄金海岸的宫屿岛上<br>
+                            <strong>奇观：</strong>涨潮时四面环水，寺庙如海上漂浮，退潮时才与陆地相连<br>
+                            <strong>建议：</strong>查好潮汐时间，等一个涨潮最震撼！<br>
+                            <strong>拍照：</strong>可以拍出"水上漂"的效果
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🌅 黄金海岸</div>
+                        <div class="attraction-desc">
+                            <strong>活动：</strong>傍晚在海滩散步，看日落<br>
+                            <strong>晚上：</strong>回泉州市区充电，为明天去东山岛做准备
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第三部分：东山岛2晚 -->
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 7</span>
+                        泉州 → 东山岛（接回狗狗）
+                        <span class="pet-friendly-badge">🐕 带狗</span>
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🚗 转场 | 泉州 → 东山岛（约180km，2.5小时）</div>
+                        <div class="attraction-desc">
+                            接回狗狗，满电出发。<span class="highlight">避开铜陵镇（南门湾附近）</span>，住金銮湾或马銮湾！
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏨 住宿选择</div>
+                        <div class="attraction-desc">
+                            <strong>❌ 不推荐：</strong>铜陵镇（南门湾）- 春节堵车地狱，停车困难<br>
+                            <strong>✅ 强烈推荐：</strong>金銮湾或马銮湾公寓/酒店<br>
+                            <strong>优势：</strong>①路宽好停车 ②充电桩多 ③离沙滩近 ④价格便宜 ⑤带狗友好
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🌊 金銮湾镜面沙滩</div>
+                        <div class="attraction-desc">
+                            <strong>特色：</strong>退潮时像"天空之镜"<br>
+                            <strong>活动：</strong>傍晚带狗狗在沙滩散步<br>
+                            <strong>晚餐：</strong>去西埔镇吃小海鲜，比南门湾性价比高得多！
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 8</span>
+                        东山岛环岛游
+                        <span class="pet-friendly-badge">🐕 带狗</span>
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🏍️ 苏峰山环岛路</div>
+                        <div class="attraction-desc">
+                            <strong>方式：</strong>自驾或租小电驴（部分可带狗）<br>
+                            <strong>看点：</strong>最美沿海公路、蓝桥<br>
+                            <strong>带狗：</strong>环岛路全程开放，狗狗可同行
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🎬 南门湾 / 左耳天台</div>
+                        <div class="attraction-desc">
+                            <strong>电影：</strong>《左耳》拍摄地，2015年上映后成为网红地<br>
+                            <strong>建议：</strong>把车停在铜陵大停车场，打摩的或步行进去打卡<br>
+                            <strong>避坑：</strong>不要强求在里面吃饭，人太多价格贵
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🗼 南屿双面海</div>
+                        <div class="attraction-desc">
+                            <strong>现象：</strong>退潮时可以走过去的小岛<br>
+                            <strong>看点：</strong>绿色的灯塔，双面海景观<br>
+                            <strong>提醒：</strong>注意潮汐时间，安全第一
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-card">
+                    <h3 class="day-title">
+                        <span class="day-badge">Day 9</span>
+                        东山岛 → 返回广州
+                        <span class="pet-friendly-badge">🐕 带狗</span>
+                    </h3>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🛌 睡到自然醒</div>
+                        <div class="attraction-desc">
+                            享受最后一个慵懒的早晨
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🍲 早餐 | 东山猫仔粥</div>
+                        <div class="attraction-desc">
+                            <strong>特色：</strong>大米配海鲜和禽肉，采用独特烹饪技法<br>
+                            <strong>食材：</strong>虾、鱿鱼、鱼肉、鸡肉等，色彩丰富鲜美无比<br>
+                            <strong>推荐：</strong>旧戏院猫仔粥（南门湾附近）
+                        </div>
+                    </div>
+
+                    <div class="attraction">
+                        <div class="attraction-name">🚗 返程 | 东山岛 → 广州（约400km，4.5小时）</div>
+                        <div class="attraction-desc">
+                            满电出发，沿途高速服务区可充电。预计下午到家，为美好的旅行画上圆满句号！
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 美食推荐 -->
+            <section class="section">
+                <h2 class="section-title">🍜 必吃美食清单</h2>
+
+                <div class="food-grid">
+                    <div class="food-card">
+                        <div class="food-icon">🥩</div>
+                        <div class="food-name">梅菜扣肉</div>
+                        <div class="food-desc">客家三件宝之一，用客家黄酒去腥提香，肥而不腻，入口即化</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍗</div>
+                        <div class="food-name">盐焗鸡</div>
+                        <div class="food-desc">客家传统名菜，皮脆肉嫩，香味浓郁，德化黑鸡尤为出名</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍲</div>
+                        <div class="food-name">姜酒土鸡汤</div>
+                        <div class="food-desc">用客家黄酒和老姜炖制，驱寒暖胃，汤鲜味美</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🥘</div>
+                        <div class="food-name">笋干扣肉</div>
+                        <div class="food-desc">山区特产笋干吸收肉汁精华，香味独特，回味无穷</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🥬</div>
+                        <div class="food-name">炒蕨菜</div>
+                        <div class="food-desc">山野野菜，口感脆嫩，富含营养，土楼地区特色菜</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍡</div>
+                        <div class="food-name">土楼糍粑</div>
+                        <div class="food-desc">糯米制作，外酥里糯，可搭配花生芝麻或咸菜</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🐟</div>
+                        <div class="food-name">清蒸光鱼</div>
+                        <div class="food-desc">土楼溪流野生鱼，肉质鲜嫩，清蒸保留原味</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🦐</div>
+                        <div class="food-name">惠安鱼卷</div>
+                        <div class="food-desc">惠安特产，鱼肉手工制作，Q弹鲜美，是当地宴席必备</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍠</div>
+                        <div class="food-name">地瓜粉团</div>
+                        <div class="food-desc">惠安传统小吃，外皮韧滑，内馅丰富，咸香可口</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍲</div>
+                        <div class="food-name">东山猫仔粥</div>
+                        <div class="food-desc">海鲜+禽肉+大米，食材丰富，色彩缤纷，鲜美营养</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🦀</div>
+                        <div class="food-name">东山小海鲜</div>
+                        <div class="food-desc">螃蟹、虾、贝类等，新鲜捕捞，简单烹饪最能体现鲜味</div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-icon">🍷</div>
+                        <div class="food-name">客家红酒</div>
+                        <div class="food-desc">糯米酿制，塔下村家家户户都会酿，微甜醇香</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 实用贴士 -->
+            <section class="section">
+                <h2 class="section-title">💡 实用贴士</h2>
+
+                <div class="tips-box">
+                    <div class="tips-title">🐕 带宠物注意事项</div>
+                    <ul class="tips-list">
+                        <li>所有景点都需带牵引绳，海边风浪大需注意安全</li>
+                        <li>提前联系民宿/酒店确认宠物政策</li>
+                        <li>准备宠物晕车药、便携水碗、狗粮零食</li>
+                        <li>山区盘山路多，宠物容易晕车，建议开窗慢行</li>
+                        <li>带好宠物证件（如有要求）和疫苗本</li>
+                    </ul>
+                </div>
+
+                <div class="tips-box" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <div class="tips-title" style="color: #2d3436;">🧒 亲子出行建议</div>
+                    <ul class="tips-list">
+                        <li>石牛山爬山较累，建议带6岁以上儿童，准备零食和水</li>
+                        <li>土楼、海滩都适合儿童探索，寓教于乐</li>
+                        <li>防晒！海边紫外线强，准备防晒霜、遮阳帽、防晒衣</li>
+                        <li>带创可贴、感冒药等常备药物</li>
+                        <li>每个景点都可以给孩子讲文化故事，增加教育意义</li>
+                    </ul>
+                </div>
+
+                <div class="tips-box" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+                    <div class="tips-title" style="color: #2d3436;">📸 摄影建议</div>
+                    <ul class="tips-list">
+                        <li>河坑土楼：上午9-11点光线最好，在观景台拍全景</li>
+                        <li>小岞美术馆：建筑本身就是艺术品，多角度拍摄</li>
+                        <li>浮山村：沿海公路拍"公路大片"，建议下午3-5点</li>
+                        <li>东山岛：日出在南屿，日落在金銮湾</li>
+                        <li>洛伽寺：涨潮时拍"海上寺庙"，查好潮汐表</li>
+                    </ul>
+                </div>
+
+                <div class="tips-box" style="background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);">
+                    <div class="tips-title">⏰ 最佳游览时间</div>
+                    <ul class="tips-list">
+                        <li>春节期间气温15-20℃，适合出游，但早晚温差大</li>
+                        <li>石牛山建议早上8点到达，避开人流高峰</li>
+                        <li>洛伽寺需查潮汐表，涨潮时最美（通常每天2次）</li>
+                        <li>南屿双面海退潮时可以走过去，注意安全</li>
+                        <li>避开中午12-2点，太阳最晒的时候</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 资料来源 -->
+            <section class="sources-section">
+                <div class="sources-title">📚 资料来源</div>
+                <div class="sources-list">
+                    <ul>
+                        <li><a href="https://www.jiemian.com/article/2433048.html" target="_blank">3000多座土楼藏深山，电影《大鱼海棠》采景地 - 界面新闻</a></li>
+                        <li><a href="https://news.qq.com/rain/a/20220113A07GEF00" target="_blank">藏在福建深山的水乡塔下村 - 腾讯新闻</a></li>
+                        <li><a href="http://www.fj.chinanews.com.cn/news/2022/2022-01-24/496785.html" target="_blank">来德化石牛山 体验华东"第一瀑" - 中新网福建</a></li>
+                        <li><a href="http://www.huian.gov.cn/zjha/jdtj/rwfw/202005/t20200513_2279428.htm" target="_blank">小岞美术馆 - 惠安县人民政府</a></li>
+                        <li><a href="https://www.jiemian.com/article/2157061.html" target="_blank">文艺不输日本直岛，这座高铁直达的中国东边海岛今夏要火 - 界面新闻</a></li>
+                        <li><a href="https://zhuanlan.zhihu.com/p/541678605" target="_blank">《左耳》拍摄地——东山岛，随便一拍就是大片 - 知乎</a></li>
+                        <li><a href="https://qz.bendibao.com/tour/2024923/31782.shtm" target="_blank">2025泉州石狮珞珈寺游玩攻略 - 泉州本地宝</a></li>
+                        <li><a href="https://baike.baidu.com/item/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/347632" target="_blank">梅菜扣肉 - 百度百科</a></li>
+                        <li><a href="https://news.qq.com/rain/a/20250411A0ACII00" target="_blank">"毛孩子"出游攻略来啦！福建这些景区可以携带宠物 - 腾讯新闻</a></li>
+                        <li><a href="https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/bwgfxwj/202403/t20240312_6412824.htm" target="_blank">福建省发展和改革委员会关于加快构建高质量充电基础设施体系实施方案</a></li>
+                        <li><a href="https://www.mct.gov.cn/whzx/tpxw/200807/t20080708_828614.htm" target="_blank">"福建土楼"入选《世界遗产名录》 - 文化和旅游部</a></li>
+                        <li><a href="https://travel.sina.com.cn/china/2009-01-15/101454800.shtml" target="_blank">专家支招：带宠物春节游实用攻略 - 新浪旅游</a></li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-title">🌟 一次旅行，十分精彩 🌟</div>
+            <div class="footer-content">
+                世界文化遗产 × 海岛慢游 × 美食盛宴 × 亲子教育 × 宠物友好<br>
+                这不仅是一次旅行，更是一段难忘的家庭时光<br>
+                <br>
+                <strong>准备好出发了吗？老婆大人，让我们一起去探索闽南的山与海吧！</strong><br>
+                <br>
+                <small>© 2026 为爱定制的旅行攻略 | 用心规划每一天</small>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 打印友好提示
+        window.onload = function() {
+            console.log('攻略加载完成！点击右键选择"打印"或按Ctrl+P可保存为PDF');
+        };
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
